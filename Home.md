@@ -1,1 +1,3 @@
-Welcome to the timefit wiki!
+# Architecture
+[Architecture](https://github.com/wooncloud/timefit/wiki/Architecture)
+
